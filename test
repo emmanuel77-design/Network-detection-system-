@@ -1,0 +1,38 @@
+time,level,message
+14:54:31,info,Sniffing started
+14:54:35,info,None packet: 192.168.226.128 → 192.168.226.131 dport=None
+14:54:35,warning,Blacklisted IP detected: 192.168.226.131
+14:54:35,info,None packet: 192.168.226.131 → 192.168.226.128 dport=None
+14:54:36,info,None packet: 192.168.226.128 → 192.168.226.131 dport=None
+14:54:36,warning,Blacklisted IP detected: 192.168.226.131
+14:54:36,info,None packet: 192.168.226.131 → 192.168.226.128 dport=None
+14:54:37,info,None packet: 192.168.226.128 → 192.168.226.131 dport=None
+14:54:37,warning,Blacklisted IP detected: 192.168.226.131
+14:54:37,info,None packet: 192.168.226.131 → 192.168.226.128 dport=None
+14:54:39,info,TCP packet: 172.64.148.235 → 192.168.226.128 dport=55532
+14:54:39,info,TCP packet: 192.168.226.128 → 172.64.148.235 dport=443
+14:54:39,info,TCP packet: 192.168.226.128 → 172.64.148.235 dport=443
+14:54:39,info,TCP packet: 172.64.148.235 → 192.168.226.128 dport=55532
+14:54:55,info,UDP packet: 192.168.226.1 → 192.168.226.255 dport=57621
+14:54:59,info,TCP packet: 172.64.148.235 → 192.168.226.128 dport=55532
+14:54:59,info,TCP packet: 192.168.226.128 → 172.64.148.235 dport=443
+14:54:59,info,TCP packet: 172.64.148.235 → 192.168.226.128 dport=55532
+14:55:01,info,UDP packet: 192.168.226.1 → 192.168.226.254 dport=67
+14:55:01,info,UDP packet: 192.168.226.254 → 192.168.226.1 dport=68
+14:55:01,info,None packet: 192.168.226.1 → 224.0.0.22 dport=None
+14:55:01,info,None packet: 192.168.226.1 → 224.0.0.22 dport=None
+14:55:01,info,None packet: 192.168.226.1 → 224.0.0.22 dport=None
+14:55:01,info,None packet: 192.168.226.1 → 224.0.0.22 dport=None
+14:55:01,info,UDP packet: 192.168.226.1 → 224.0.0.252 dport=5355
+14:55:02,info,None packet: 192.168.226.1 → 224.0.0.22 dport=None
+14:55:02,info,TCP packet: 192.168.226.128 → 104.18.32.47 dport=443
+14:55:02,info,TCP packet: 192.168.226.128 → 34.36.137.203 dport=443
+14:55:02,info,TCP packet: 104.18.32.47 → 192.168.226.128 dport=39218
+14:55:02,info,TCP packet: 34.36.137.203 → 192.168.226.128 dport=57352
+14:55:02,info,TCP packet: 104.18.32.47 → 192.168.226.128 dport=39218
+14:55:02,info,TCP packet: 192.168.226.128 → 104.18.32.47 dport=443
+14:55:02,info,TCP packet: 34.36.137.203 → 192.168.226.128 dport=57352
+14:55:02,info,TCP packet: 192.168.226.128 → 34.36.137.203 dport=443
+14:55:02,info,UDP packet: 192.168.226.1 → 224.0.0.252 dport=5355
+14:55:17,warning,Sniffing stopped
+14:55:17,info,TCP packet: 192.168.226.128 → 104.18.36.169 dport=443
